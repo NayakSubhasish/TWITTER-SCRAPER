@@ -18,7 +18,7 @@ from src.utils.config import config
 from src.utils.logger import logger, perf_logger
 from src.data_collection.twitter_scraper import TwitterScraper, StreamingTwitterScraper
 from src.data_collection.twscrape_scraper import TwscrapeTwitterScraperSync
-from realistic_twitter_scraper import RealisticTwitterScraper
+# from realistic_twitter_scraper import RealisticTwitterScraper  # Removed - using real_twitter_scraper instead
 from real_twitter_scraper import RealTwitterScraper
 from src.data_collection.data_validator import TweetDataValidator
 from src.data_processing.data_cleaner import DataCleaner

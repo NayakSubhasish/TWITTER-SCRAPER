@@ -1,0 +1,49 @@
+MARKET INTELLIGENCE SYSTEM - SAMPLE DATA ANALYSIS
+============================================================
+
+DEDUPLICATION REPORT:
+=== Deduplication Report ===
+Method: unknown
+Original count: 100
+Final count: 28
+Removed count: 0
+Deduplication rate: 0.00%
+
+ANALYSIS REPORT:
+=== Text Analysis Report ===
+Total tweets analyzed: 28
+Total features extracted: 106
+
+Sentiment Statistics:
+  Mean: 0.104
+  Std: 0.550
+  Min: -0.784
+  Max: 0.919
+
+Average market relevance: 0.118
+
+Top 5 Most Important Features:
+  1. financial_sentiment: 0.479
+  2. vader_compound: 0.169
+  3. vader_positive: 0.118
+  4. sentiment_confidence: 0.076
+  5. vader_negative: 0.073
+
+SIGNAL REPORT:
+=== Trading Signal Report ===
+Total signals generated: 28
+
+Signal Distribution:
+  strong_bullish: 19 (67.9%)
+  bullish: 8 (28.6%)
+  neutral: 1 (3.6%)
+
+Signal Statistics:
+  Mean: 0.378
+  Std: 0.171
+  Min: 0.054
+  Max: 0.708
+
+Confidence Statistics:
+  Mean: 0.207
+  Std: 0.094

@@ -1,0 +1,907 @@
+{
+  "raw_tweets": [
+    {
+      "username": "BeyondTrading07",
+      "timestamp": "2025-10-04T01:21:57.000Z",
+      "content": "Revised Lot Sizes\n\n#Nifty50 #banknifty",
+      "engagement_metrics": {
+        "likes": 64,
+        "retweets": 5,
+        "replies": 15,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#Nifty50",
+        "#banknifty"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:22:42.874889",
+      "tweet_id": "real_tweet_nifty50_0_1759942362",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "prsablue",
+      "timestamp": "2025-10-06T12:21:33.000Z",
+      "content": "EXAMPLE OF A \"MINICOIL\" \n\n#SANDUMA\n\n#nifty #nifty50 #sensex #stockmarket #banknifty #StocksToWatch #giftnifty #StocksInFocus #stocks #watchlist #investment",
+      "engagement_metrics": {
+        "likes": 9,
+        "retweets": 1,
+        "replies": 2,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#SANDUMA",
+        "#nifty",
+        "#nifty50",
+        "#sensex",
+        "#stockmarket",
+        "#banknifty",
+        "#StocksToWatch",
+        "#giftnifty",
+        "#StocksInFocus",
+        "#stocks",
+        "#watchlist",
+        "#investment"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:22:43.409989",
+      "tweet_id": "real_tweet_nifty50_1_1759942363",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "chartkingzzz",
+      "timestamp": "2025-10-01T13:00:37.000Z",
+      "content": "youtube.com/live/r55kicLQD\n…\n\n#Nifty #Nifty50 #Elliott_Wave \n\nI discussed this concept during the live session.",
+      "engagement_metrics": {
+        "likes": 33,
+        "retweets": 0,
+        "replies": 4,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#Nifty",
+        "#Nifty50",
+        "#Elliott_Wave"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:22:43.880901",
+      "tweet_id": "real_tweet_nifty50_2_1759942363",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "BullsofMarket12",
+      "timestamp": "2025-10-07T16:56:23.000Z",
+      "content": "Markolines above 180 \nAt the verge of Base Breakout \nExpecting this green candle here \n\nNo recco, Just sharing my view.\n\n#StockMarket #StocksInFocus #Nifty50",
+      "engagement_metrics": {
+        "likes": 20,
+        "retweets": 4,
+        "replies": 2,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#StockMarket",
+        "#StocksInFocus",
+        "#Nifty50"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:22:44.513351",
+      "tweet_id": "real_tweet_nifty50_3_1759942364",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "shobhit211221",
+      "timestamp": "2025-10-06T14:18:42.000Z",
+      "content": "“How come all my strategies are profitable but I m not” - A retail trader \n\n#nifty #sensex",
+      "engagement_metrics": {
+        "likes": 8,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#nifty",
+        "#sensex"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:23:54.095355",
+      "tweet_id": "real_tweet_sensex_0_1759942434",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "Sahilpahwa09",
+      "timestamp": "2025-09-29T13:23:52.000Z",
+      "content": "Minor degree wave (ii) going on!!! Once done (iii) of 5 next!!!\n\n#SENSEX",
+      "engagement_metrics": {
+        "likes": 70,
+        "retweets": 3,
+        "replies": 2,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#SENSEX"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:23:54.526487",
+      "tweet_id": "real_tweet_sensex_1_1759942434",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "MagicNifty",
+      "timestamp": "2025-10-01T07:58:14.000Z",
+      "content": "#Sensex Expiry \n\n Hows The  Trades !!! \nHope you are earning Free !!",
+      "engagement_metrics": {
+        "likes": 29,
+        "retweets": 4,
+        "replies": 8,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#Sensex"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:23:54.987552",
+      "tweet_id": "real_tweet_sensex_2_1759942434",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "CNBCTV18Live",
+      "timestamp": "2025-10-08T07:44:45.000Z",
+      "content": "#CNBCTV18Market | Market off day's low; #Sensex back in green",
+      "engagement_metrics": {
+        "likes": 14,
+        "retweets": 2,
+        "replies": 0,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#CNBCTV18Market",
+        "#Sensex"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:23:55.464159",
+      "tweet_id": "real_tweet_sensex_3_1759942435",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "ak_tradelearner",
+      "timestamp": "2025-09-30T07:23:22.000Z",
+      "content": "सुबह का तारा #banknifty loading ?",
+      "engagement_metrics": {
+        "likes": 4,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#banknifty"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:25:15.459385",
+      "tweet_id": "real_tweet_banknifty_0_1759942515",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "UremO_24",
+      "timestamp": "2025-09-30T07:40:29.000Z",
+      "content": "BE BULLISH & BLOCK THOSE WHO SAYS “21000”\n\n#nifty #banknifty",
+      "engagement_metrics": {
+        "likes": 107,
+        "retweets": 5,
+        "replies": 8,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#nifty",
+        "#banknifty"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:25:16.133056",
+      "tweet_id": "real_tweet_banknifty_1_1759942516",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "chartians",
+      "timestamp": "2025-10-07T06:46:16.000Z",
+      "content": "#BANKNIFTY \nRetest  Base  Breakout ",
+      "engagement_metrics": {
+        "likes": 39,
+        "retweets": 1,
+        "replies": 4,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#BANKNIFTY"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:25:16.856563",
+      "tweet_id": "real_tweet_banknifty_2_1759942516",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "MoneyNaad",
+      "timestamp": "2025-10-05T11:14:01.000Z",
+      "content": "#BankNifty- Looking very Bullish. Possibility of Inverse H&S. If sustained above 55800, the target is 56600/57300. Minor res @ 55800 & 56100-200\n\nGood support @ 55000\n\nNo trading suggestion. DYOR!\n\n#NiftyBank #Nifty #Nifty50 #GANN",
+      "engagement_metrics": {
+        "likes": 46,
+        "retweets": 4,
+        "replies": 4,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#BankNifty",
+        "#NiftyBank",
+        "#Nifty",
+        "#Nifty50",
+        "#GANN"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:25:17.613945",
+      "tweet_id": "real_tweet_banknifty_3_1759942517",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "AlgoBoffin",
+      "timestamp": "2025-10-05T08:05:26.000Z",
+      "content": "#BankNifty Index against Gold has already broken most supports. ReTest 2008 Low against Gold possible.",
+      "engagement_metrics": {
+        "likes": 22,
+        "retweets": 0,
+        "replies": 5,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#BankNifty"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:25:18.330794",
+      "tweet_id": "real_tweet_banknifty_4_1759942518",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "itseliyt",
+      "timestamp": "2025-09-29T06:30:07.000Z",
+      "content": "In this video I broke down my GOLD trade \n\nWhy I took the setup\n\nHow I managed it to a clean 1:5R\nThe entries I missed (and what I learned) \nPerfect mix of lessons + results.\n$xauusd #Trading",
+      "engagement_metrics": {
+        "likes": 23,
+        "retweets": 5,
+        "replies": 3,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#Trading"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:26:53.829565",
+      "tweet_id": "real_tweet_trading_0_1759942613",
+      "source": "real_twitter_scraper"
+    },
+    {
+      "username": "AnkurPatel59",
+      "timestamp": "2025-10-07T14:46:00.000Z",
+      "content": "#Trading",
+      "engagement_metrics": {
+        "likes": 436,
+        "retweets": 56,
+        "replies": 16,
+        "quotes": 0
+      },
+      "hashtags": [
+        "#Trading"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:26:54.400417",
+      "tweet_id": "real_tweet_trading_1_1759942614",
+      "source": "real_twitter_scraper"
+    }
+  ],
+  "cleaned_tweets": [
+    {
+      "username": "BeyondTrading07",
+      "timestamp": "2025-10-04T01:21:57+00:00",
+      "content": "Revised Lot Sizes #Nifty50 #banknifty",
+      "engagement_metrics": {
+        "likes": 64,
+        "retweets": 5,
+        "replies": 15,
+        "views": 0
+      },
+      "hashtags": [
+        "#nifty50",
+        "#banknifty"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:22:42.874889",
+      "tweet_id": "real_tweet_nifty50_0_1759942362",
+      "source": "real_twitter_scraper",
+      "content_length": 37,
+      "market_relevance_score": 0.7,
+      "engagement_score": 1.0,
+      "sentiment_indicators": {
+        "positive_words": 0,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 1,
+      "day_of_week": 5,
+      "is_weekend": true,
+      "is_market_hours": false,
+      "word_count": 5,
+      "char_count": 37,
+      "has_question": false,
+      "has_exclamation": false,
+      "has_numbers": true,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "105ebdf6ec01aaeb49017264c1d61cdb"
+    },
+    {
+      "username": "prsablue",
+      "timestamp": "2025-10-06T12:21:33+00:00",
+      "content": "EXAMPLE OF A \"MINICOIL\" #SANDUMA #nifty #nifty50 #sensex #stockmarket #banknifty #StocksToWatch #giftnifty #StocksInFocus #stocks #watchlist #investment",
+      "engagement_metrics": {
+        "likes": 9,
+        "retweets": 1,
+        "replies": 2,
+        "views": 0
+      },
+      "hashtags": [
+        "#giftnifty",
+        "#stocksinfocus",
+        "#sensex",
+        "#banknifty",
+        "#investment",
+        "#nifty50",
+        "#stockmarket",
+        "#nifty",
+        "#sanduma",
+        "#watchlist",
+        "#stockstowatch",
+        "#stocks"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:22:43.409989",
+      "tweet_id": "real_tweet_nifty50_1_1759942363",
+      "source": "real_twitter_scraper",
+      "content_length": 152,
+      "market_relevance_score": 1.0,
+      "engagement_score": 0.17,
+      "sentiment_indicators": {
+        "positive_words": 0,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 12,
+      "day_of_week": 0,
+      "is_weekend": false,
+      "is_market_hours": true,
+      "word_count": 16,
+      "char_count": 152,
+      "has_question": false,
+      "has_exclamation": false,
+      "has_numbers": true,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "33a562bf98848ef169f24a041624fd7c"
+    },
+    {
+      "username": "chartkingzzz",
+      "timestamp": "2025-10-01T13:00:37+00:00",
+      "content": "youtube.com/live/r55kicLQD ... #Nifty #Nifty50 #Elliott_Wave I discussed this concept during the live session.",
+      "engagement_metrics": {
+        "likes": 33,
+        "retweets": 0,
+        "replies": 4,
+        "views": 0
+      },
+      "hashtags": [
+        "#nifty",
+        "#elliott_wave",
+        "#nifty50"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:22:43.880901",
+      "tweet_id": "real_tweet_nifty50_2_1759942363",
+      "source": "real_twitter_scraper",
+      "content_length": 110,
+      "market_relevance_score": 0.4,
+      "engagement_score": 0.45,
+      "sentiment_indicators": {
+        "positive_words": 0,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 13,
+      "day_of_week": 2,
+      "is_weekend": false,
+      "is_market_hours": true,
+      "word_count": 13,
+      "char_count": 110,
+      "has_question": false,
+      "has_exclamation": false,
+      "has_numbers": true,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "5506d4a80948bd92213967288a1df7cc"
+    },
+    {
+      "username": "BullsofMarket12",
+      "timestamp": "2025-10-07T16:56:23+00:00",
+      "content": "Markolines above 180 At the verge of Base Breakout Expecting this green candle here No recco, Just sharing my view. #StockMarket #StocksInFocus #Nifty50",
+      "engagement_metrics": {
+        "likes": 20,
+        "retweets": 4,
+        "replies": 2,
+        "views": 0
+      },
+      "hashtags": [
+        "#stocksinfocus",
+        "#stockmarket",
+        "#nifty50"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:22:44.513351",
+      "tweet_id": "real_tweet_nifty50_3_1759942364",
+      "source": "real_twitter_scraper",
+      "content_length": 152,
+      "market_relevance_score": 0.6000000000000001,
+      "engagement_score": 0.34,
+      "sentiment_indicators": {
+        "positive_words": 0,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 16,
+      "day_of_week": 1,
+      "is_weekend": false,
+      "is_market_hours": false,
+      "word_count": 23,
+      "char_count": 152,
+      "has_question": false,
+      "has_exclamation": false,
+      "has_numbers": true,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "c7f478487428febf03fbfb0e01158869"
+    },
+    {
+      "username": "shobhit211221",
+      "timestamp": "2025-10-06T14:18:42+00:00",
+      "content": "“How come all my strategies are profitable but I m not” - A retail trader #nifty #sensex",
+      "engagement_metrics": {
+        "likes": 8,
+        "retweets": 0,
+        "replies": 2,
+        "views": 0
+      },
+      "hashtags": [
+        "#nifty",
+        "#sensex"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:23:54.095355",
+      "tweet_id": "real_tweet_sensex_0_1759942434",
+      "source": "real_twitter_scraper",
+      "content_length": 88,
+      "market_relevance_score": 0.5,
+      "engagement_score": 0.14,
+      "sentiment_indicators": {
+        "positive_words": 1,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 14,
+      "day_of_week": 0,
+      "is_weekend": false,
+      "is_market_hours": true,
+      "word_count": 17,
+      "char_count": 88,
+      "has_question": false,
+      "has_exclamation": false,
+      "has_numbers": false,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "d7e2e8123b9548bf513a853d85e7f61a"
+    },
+    {
+      "username": "Sahilpahwa09",
+      "timestamp": "2025-09-29T13:23:52+00:00",
+      "content": "Minor degree wave (ii) going on!!! Once done (iii) of 5 next!!! #SENSEX",
+      "engagement_metrics": {
+        "likes": 70,
+        "retweets": 3,
+        "replies": 2,
+        "views": 0
+      },
+      "hashtags": [
+        "#sensex"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:23:54.526487",
+      "tweet_id": "real_tweet_sensex_1_1759942434",
+      "source": "real_twitter_scraper",
+      "content_length": 71,
+      "market_relevance_score": 0.30000000000000004,
+      "engagement_score": 0.82,
+      "sentiment_indicators": {
+        "positive_words": 0,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 13,
+      "day_of_week": 0,
+      "is_weekend": false,
+      "is_market_hours": true,
+      "word_count": 13,
+      "char_count": 71,
+      "has_question": false,
+      "has_exclamation": true,
+      "has_numbers": true,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "c367bcc318275209bd22cbead72c1737"
+    },
+    {
+      "username": "MagicNifty",
+      "timestamp": "2025-10-01T07:58:14+00:00",
+      "content": "#Sensex Expiry Hows The Trades !!! Hope you are earning Free !!",
+      "engagement_metrics": {
+        "likes": 29,
+        "retweets": 4,
+        "replies": 8,
+        "views": 0
+      },
+      "hashtags": [
+        "#sensex"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:23:54.987552",
+      "tweet_id": "real_tweet_sensex_2_1759942434",
+      "source": "real_twitter_scraper",
+      "content_length": 63,
+      "market_relevance_score": 0.30000000000000004,
+      "engagement_score": 0.61,
+      "sentiment_indicators": {
+        "positive_words": 0,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 7,
+      "day_of_week": 2,
+      "is_weekend": false,
+      "is_market_hours": false,
+      "word_count": 12,
+      "char_count": 63,
+      "has_question": false,
+      "has_exclamation": true,
+      "has_numbers": false,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "cf21cabf4cafda5960087d54fb809915"
+    },
+    {
+      "username": "CNBCTV18Live",
+      "timestamp": "2025-10-08T07:44:45+00:00",
+      "content": "#CNBCTV18Market | Market off day's low; #Sensex back in green",
+      "engagement_metrics": {
+        "likes": 14,
+        "retweets": 2,
+        "replies": 0,
+        "views": 0
+      },
+      "hashtags": [
+        "#cnbctv18market",
+        "#sensex"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:23:55.464159",
+      "tweet_id": "real_tweet_sensex_3_1759942435",
+      "source": "real_twitter_scraper",
+      "content_length": 61,
+      "market_relevance_score": 0.30000000000000004,
+      "engagement_score": 0.18,
+      "sentiment_indicators": {
+        "positive_words": 0,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 7,
+      "day_of_week": 2,
+      "is_weekend": false,
+      "is_market_hours": false,
+      "word_count": 10,
+      "char_count": 61,
+      "has_question": false,
+      "has_exclamation": false,
+      "has_numbers": true,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "ffae3fbbf07ef9e2e4689c79a18d7628"
+    },
+    {
+      "username": "ak_tradelearner",
+      "timestamp": "2025-09-30T07:23:22+00:00",
+      "content": "सुबह का तारा #banknifty loading ?",
+      "engagement_metrics": {
+        "likes": 4,
+        "retweets": 1,
+        "replies": 0,
+        "views": 0
+      },
+      "hashtags": [
+        "#banknifty"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:25:15.459385",
+      "tweet_id": "real_tweet_banknifty_0_1759942515",
+      "source": "real_twitter_scraper",
+      "content_length": 33,
+      "market_relevance_score": 0.4,
+      "engagement_score": 0.06,
+      "sentiment_indicators": {
+        "positive_words": 0,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 7,
+      "day_of_week": 1,
+      "is_weekend": false,
+      "is_market_hours": false,
+      "word_count": 6,
+      "char_count": 33,
+      "has_question": true,
+      "has_exclamation": false,
+      "has_numbers": false,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "79cff2341047e244f1d832f8ab2c0f56"
+    },
+    {
+      "username": "UremO_24",
+      "timestamp": "2025-09-30T07:40:29+00:00",
+      "content": "BE BULLISH & BLOCK THOSE WHO SAYS “21000” #nifty #banknifty",
+      "engagement_metrics": {
+        "likes": 107,
+        "retweets": 5,
+        "replies": 8,
+        "views": 0
+      },
+      "hashtags": [
+        "#nifty",
+        "#banknifty"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:25:16.133056",
+      "tweet_id": "real_tweet_banknifty_1_1759942516",
+      "source": "real_twitter_scraper",
+      "content_length": 59,
+      "market_relevance_score": 0.5,
+      "engagement_score": 1.0,
+      "sentiment_indicators": {
+        "positive_words": 1,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 7,
+      "day_of_week": 1,
+      "is_weekend": false,
+      "is_market_hours": false,
+      "word_count": 10,
+      "char_count": 59,
+      "has_question": false,
+      "has_exclamation": false,
+      "has_numbers": true,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "67398ecddb581d172a7b0bbba7f26d11"
+    },
+    {
+      "username": "chartians",
+      "timestamp": "2025-10-07T06:46:16+00:00",
+      "content": "#BANKNIFTY Retest Base Breakout",
+      "engagement_metrics": {
+        "likes": 39,
+        "retweets": 1,
+        "replies": 4,
+        "views": 0
+      },
+      "hashtags": [
+        "#banknifty"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:25:16.856563",
+      "tweet_id": "real_tweet_banknifty_2_1759942516",
+      "source": "real_twitter_scraper",
+      "content_length": 31,
+      "market_relevance_score": 0.4,
+      "engagement_score": 0.53,
+      "sentiment_indicators": {
+        "positive_words": 0,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 6,
+      "day_of_week": 1,
+      "is_weekend": false,
+      "is_market_hours": false,
+      "word_count": 4,
+      "char_count": 31,
+      "has_question": false,
+      "has_exclamation": false,
+      "has_numbers": false,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "3f961a5bd6236bc4b1b617d104f6fea4"
+    },
+    {
+      "username": "MoneyNaad",
+      "timestamp": "2025-10-05T11:14:01+00:00",
+      "content": "#BankNifty- Looking very Bullish. Possibility of Inverse H&S. If sustained above 55800, the target is 56600/57300. Minor res @ 55800 & 56100-200 Good support @ 55000 No trading suggestion. DYOR! #NiftyBank #Nifty #Nifty50 #GANN",
+      "engagement_metrics": {
+        "likes": 46,
+        "retweets": 4,
+        "replies": 4,
+        "views": 0
+      },
+      "hashtags": [
+        "#banknifty",
+        "#niftybank",
+        "#nifty50",
+        "#nifty",
+        "#gann"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:25:17.613945",
+      "tweet_id": "real_tweet_banknifty_3_1759942517",
+      "source": "real_twitter_scraper",
+      "content_length": 227,
+      "market_relevance_score": 0.8999999999999999,
+      "engagement_score": 0.66,
+      "sentiment_indicators": {
+        "positive_words": 3,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 11,
+      "day_of_week": 6,
+      "is_weekend": true,
+      "is_market_hours": true,
+      "word_count": 34,
+      "char_count": 227,
+      "has_question": false,
+      "has_exclamation": true,
+      "has_numbers": true,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "5736048e07abf57b85d2ef28c4e13ef7"
+    },
+    {
+      "username": "AlgoBoffin",
+      "timestamp": "2025-10-05T08:05:26+00:00",
+      "content": "#BankNifty Index against Gold has already broken most supports. ReTest 2008 Low against Gold possible.",
+      "engagement_metrics": {
+        "likes": 22,
+        "retweets": 0,
+        "replies": 5,
+        "views": 0
+      },
+      "hashtags": [
+        "#banknifty"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:25:18.330794",
+      "tweet_id": "real_tweet_banknifty_4_1759942518",
+      "source": "real_twitter_scraper",
+      "content_length": 102,
+      "market_relevance_score": 0.4,
+      "engagement_score": 0.37,
+      "sentiment_indicators": {
+        "positive_words": 3,
+        "negative_words": 0,
+        "neutral_words": 0
+      },
+      "hour": 8,
+      "day_of_week": 6,
+      "is_weekend": true,
+      "is_market_hours": false,
+      "word_count": 15,
+      "char_count": 102,
+      "has_question": false,
+      "has_exclamation": false,
+      "has_numbers": true,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "8dd4f20e09a09d610eee10268536cfa2"
+    },
+    {
+      "username": "itseliyt",
+      "timestamp": "2025-09-29T06:30:07+00:00",
+      "content": "In this video I broke down my GOLD trade Why I took the setup How I managed it to a clean 1:5R The entries I missed (and what I learned) Perfect mix of lessons + results. $xauusd #Trading",
+      "engagement_metrics": {
+        "likes": 23,
+        "retweets": 5,
+        "replies": 3,
+        "views": 0
+      },
+      "hashtags": [
+        "#trading"
+      ],
+      "mentions": [],
+      "collected_at": "2025-10-08T22:26:53.829565",
+      "tweet_id": "real_tweet_trading_0_1759942613",
+      "source": "real_twitter_scraper",
+      "content_length": 187,
+      "market_relevance_score": 0.30000000000000004,
+      "engagement_score": 0.42,
+      "sentiment_indicators": {
+        "positive_words": 1,
+        "negative_words": 1,
+        "neutral_words": 0
+      },
+      "hour": 6,
+      "day_of_week": 0,
+      "is_weekend": false,
+      "is_market_hours": false,
+      "word_count": 38,
+      "char_count": 187,
+      "has_question": false,
+      "has_exclamation": false,
+      "has_numbers": true,
+      "has_uppercase": false,
+      "stock_mentions": 0,
+      "percentage_mentions": 0,
+      "price_mentions": 0,
+      "content_hash": "6f38174e51c096d9c5579697c4616405"
+    }
+  ],
+  "analysis_results": "    tweet_id         username  ...  tfidf_15  tfidf_16\n0          0  BeyondTrading07  ...  0.000000  0.000000\n1          1         prsablue  ...  0.456479  0.000000\n2          2     chartkingzzz  ...  0.000000  0.000000\n3          3  BullsofMarket12  ...  0.391052  0.000000\n4          4    shobhit211221  ...  0.000000  0.000000\n5          5     Sahilpahwa09  ...  0.000000  0.000000\n6          6       MagicNifty  ...  0.000000  0.000000\n7          7     CNBCTV18Live  ...  0.000000  0.000000\n8          8  ak_tradelearner  ...  0.000000  0.000000\n9          9         UremO_24  ...  0.000000  0.000000\n10        10        chartians  ...  0.000000  0.000000\n11        11        MoneyNaad  ...  0.000000  0.436030\n12        12       AlgoBoffin  ...  0.000000  0.000000\n13        13         itseliyt  ...  0.000000  0.707107\n\n[14 rows x 52 columns]",
+  "signals": "      signal  confidence  ...  sentiment_score  signal_source\n0   0.300000    0.252998  ...         0.000000       source_0\n1   0.300000    0.252998  ...         0.000000       source_0\n2   0.300669    0.253563  ...         0.040909       source_0\n3   0.327299    0.276020  ...         0.261240       source_0\n4   0.362499    0.305705  ...         0.395280       source_0\n5   0.299914    0.252926  ...        -0.014648       source_0\n6   0.404817    0.341393  ...         0.511900       source_0\n7   0.293315    0.247361  ...        -0.129280       source_0\n8   0.300000    0.252998  ...         0.000000       source_0\n9   0.322824    0.272247  ...         0.075120       source_0\n10  0.322923    0.272330  ...         0.060000       source_0\n11  0.483411    0.407674  ...         0.605155       source_0\n12  0.338628    0.285575  ...         0.170900       source_0\n13  0.350693    0.295749  ...         0.257111       source_0\n\n[14 rows x 13 columns]",
+  "aggregated_signals": "                    timestamp  signal_mean  ...  signal_direction  signal_magnitude\n0   2025-09-29 06:00:00+00:00     0.350693  ...           bullish            medium\n1   2025-09-29 07:00:00+00:00          NaN  ...           neutral               low\n2   2025-09-29 08:00:00+00:00          NaN  ...           neutral               low\n3   2025-09-29 09:00:00+00:00          NaN  ...           neutral               low\n4   2025-09-29 10:00:00+00:00          NaN  ...           neutral               low\n..                        ...          ...  ...               ...               ...\n213 2025-10-08 03:00:00+00:00          NaN  ...           neutral               low\n214 2025-10-08 04:00:00+00:00          NaN  ...           neutral               low\n215 2025-10-08 05:00:00+00:00          NaN  ...           neutral               low\n216 2025-10-08 06:00:00+00:00          NaN  ...           neutral               low\n217 2025-10-08 07:00:00+00:00     0.293315  ...           bullish            medium\n\n[218 rows x 16 columns]",
+  "plots": {
+    "sentiment_timeline": "Figure({\n    'data': [{'line': {'color': 'blue', 'width': 2},\n              'marker': {'size': 4},\n              'mode': 'lines+markers',\n              'name': 'Sentiment',\n              'type': 'scatter',\n              'x': array(['2025-09-29T06:30:07.000000000', '2025-09-29T13:23:52.000000000',\n                          '2025-09-30T07:23:22.000000000', '2025-09-30T07:40:29.000000000',\n                          '2025-10-01T07:58:14.000000000', '2025-10-01T13:00:37.000000000',\n                          '2025-10-04T01:21:57.000000000', '2025-10-05T08:05:26.000000000',\n                          '2025-10-05T11:14:01.000000000', '2025-10-06T12:21:33.000000000',\n                          '2025-10-06T14:18:42.000000000', '2025-10-07T06:46:16.000000000',\n                          '2025-10-07T16:56:23.000000000', '2025-10-08T07:44:45.000000000'],\n                         dtype='datetime64[ns]'),\n              'y': {'bdata': ('uURqKYJ00D8AAAAAAACOvwAAAAAAAA' ... 'tRuK4/8gwa+ie40D/OcAM+P4zAvw=='),\n                    'dtype': 'f8'}},\n             {'hoverinfo': 'skip',\n              'line': {'width': 0},\n              'mode': 'lines',\n              'showlegend': False,\n              'type': 'scatter',\n              'x': array(['2025-09-29T06:30:07.000000000', '2025-09-29T13:23:52.000000000',\n                          '2025-09-30T07:23:22.000000000', '2025-09-30T07:40:29.000000000',\n                          '2025-10-01T07:58:14.000000000', '2025-10-01T13:00:37.000000000',\n                          '2025-10-04T01:21:57.000000000', '2025-10-05T08:05:26.000000000',\n                          '2025-10-05T11:14:01.000000000', '2025-10-06T12:21:33.000000000',\n                          '2025-10-06T14:18:42.000000000', '2025-10-07T06:46:16.000000000',\n                          '2025-10-07T16:56:23.000000000', '2025-10-08T07:44:45.000000000'],\n                         dtype='datetime64[ns]'),\n              'y': {'bdata': ('uURqKYJ04D8AAAAAAAAAAAAAAAAAAA' ... 'tRuL4/8gwa+ie44D8AAAAAAAAAAA=='),\n                    'dtype': 'f8'}},\n             {'fill': 'tonexty',\n              'fillcolor': 'rgba(0,100,80,0.2)',\n              'hoverinfo': 'skip',\n              'line': {'width': 0},\n              'mode': 'lines',\n              'name': 'Confidence Band',\n              'type': 'scatter',\n              'x': array(['2025-09-29T06:30:07.000000000', '2025-09-29T13:23:52.000000000',\n                          '2025-09-30T07:23:22.000000000', '2025-09-30T07:40:29.000000000',\n                          '2025-10-01T07:58:14.000000000', '2025-10-01T13:00:37.000000000',\n                          '2025-10-04T01:21:57.000000000', '2025-10-05T08:05:26.000000000',\n                          '2025-10-05T11:14:01.000000000', '2025-10-06T12:21:33.000000000',\n                          '2025-10-06T14:18:42.000000000', '2025-10-07T06:46:16.000000000',\n                          '2025-10-07T16:56:23.000000000', '2025-10-08T07:44:45.000000000'],\n                         dtype='datetime64[ns]'),\n              'y': {'bdata': ('AAAAAAAAAAAAAAAAAACevwAAAAAAAA' ... 'AAAAAAAAAAAAAAAADOcAM+P4zQvw=='),\n                    'dtype': 'f8'}}],\n    'layout': {'hovermode': 'x unified',\n               'template': '...',\n               'title': {'text': 'Sentiment Timeline'},\n               'xaxis': {'title': {'text': 'Time'}},\n               'yaxis': {'title': {'text': 'Sentiment Score'}}}\n})",
+    "signal_distribution": "Figure({\n    'data': [{'domain': {'x': [0.55, 1.0], 'y': [0.625, 1.0]},\n              'labels': array(['weak', 'strong_bullish', 'bullish'], dtype=object),\n              'name': 'Signal Types',\n              'type': 'pie',\n              'values': {'bdata': 'zQAJAAQA', 'dtype': 'i2'}}],\n    'layout': {'annotations': [{'font': {'size': 16},\n                                'showarrow': False,\n                                'text': 'Signal Distribution',\n                                'x': 0.225,\n                                'xanchor': 'center',\n                                'xref': 'paper',\n                                'y': 1.0,\n                                'yanchor': 'bottom',\n                                'yref': 'paper'},\n                               {'font': {'size': 16},\n                                'showarrow': False,\n                                'text': 'Signal Types',\n                                'x': 0.775,\n                                'xanchor': 'center',\n                                'xref': 'paper',\n                                'y': 1.0,\n                                'yanchor': 'bottom',\n                                'yref': 'paper'},\n                               {'font': {'size': 16},\n                                'showarrow': False,\n                                'text': 'Confidence Distribution',\n                                'x': 0.225,\n                                'xanchor': 'center',\n                                'xref': 'paper',\n                                'y': 0.375,\n                                'yanchor': 'bottom',\n                                'yref': 'paper'},\n                               {'font': {'size': 16},\n                                'showarrow': False,\n                                'text': 'Time Series',\n                                'x': 0.775,\n                                'xanchor': 'center',\n                                'xref': 'paper',\n                                'y': 0.375,\n                                'yanchor': 'bottom',\n                                'yref': 'paper'}],\n               'height': 800,\n               'showlegend': False,\n               'template': '...',\n               'title': {'text': 'Signal Distribution'},\n               'xaxis': {'anchor': 'y', 'domain': [0.0, 0.45]},\n               'xaxis2': {'anchor': 'y2', 'domain': [0.0, 0.45]},\n               'xaxis3': {'anchor': 'y3', 'domain': [0.55, 1.0]},\n               'yaxis': {'anchor': 'x', 'domain': [0.625, 1.0]},\n               'yaxis2': {'anchor': 'x2', 'domain': [0.0, 0.375]},\n               'yaxis3': {'anchor': 'x3', 'domain': [0.0, 0.375]}}\n})",
+    "market_heatmap": "Figure({\n    'data': [{'colorscale': [[0.0, 'rgb(103,0,31)'], [0.1, 'rgb(178,24,43)'],\n                             [0.2, 'rgb(214,96,77)'], [0.3, 'rgb(244,165,130)'],\n                             [0.4, 'rgb(253,219,199)'], [0.5, 'rgb(247,247,247)'],\n                             [0.6, 'rgb(209,229,240)'], [0.7, 'rgb(146,197,222)'],\n                             [0.8, 'rgb(67,147,195)'], [0.9, 'rgb(33,102,172)'],\n                             [1.0, 'rgb(5,48,97)']],\n              'hoverongaps': False,\n              'hovertemplate': '<b>%{y}</b> vs <b>%{x}</b><br>Correlation: %{z:.3f}<extra></extra>',\n              'text': {'bdata': ('AAAAAAAA8D+amZmZmZmpv1yPwvUoXO' ... 'yPwvXgP3E9CtejcM0/AAAAAAAA8D8='),\n                       'dtype': 'f8',\n                       'shape': '20, 20'},\n              'textfont': {'color': 'black', 'size': 12},\n              'texttemplate': '%{text}',\n              'type': 'heatmap',\n              'x': array(['vader_positive', 'vader_negative', 'vader_neutral', 'vader_compound',\n                          'textblob_polarity', 'textblob_subjectivity', 'financial_sentiment',\n                          'combined_sentiment', 'sentiment_confidence', 'market_indices_count',\n                          'market_stocks_count', 'market_sectors_count', 'market_trading_count',\n                          'market_relevance_score', 'buy_signals', 'sell_signals', 'hold_signals',\n                          'word_count', 'hashtag_count', 'mention_count'], dtype=object),\n              'y': array(['vader_positive', 'vader_negative', 'vader_neutral', 'vader_compound',\n                          'textblob_polarity', 'textblob_subjectivity', 'financial_sentiment',\n                          'combined_sentiment', 'sentiment_confidence', 'market_indices_count',\n                          'market_stocks_count', 'market_sectors_count', 'market_trading_count',\n                          'market_relevance_score', 'buy_signals', 'sell_signals', 'hold_signals',\n                          'word_count', 'hashtag_count', 'mention_count'], dtype=object),\n              'z': {'bdata': ('AAAAAAAA8D9qKyLNnlGqv4YaF0vGQO' ... 'LGmfDgP3dR4aqZsM0/AAAAAAAA8D8='),\n                    'dtype': 'f8',\n                    'shape': '20, 20'},\n              'zmax': 1,\n              'zmid': 0,\n              'zmin': -1}],\n    'layout': {'font': {'size': 10},\n               'height': 600,\n               'template': '...',\n               'title': {'font': {'size': 16}, 'text': 'Market Analysis Heatmap', 'x': 0.5, 'xanchor': 'center'},\n               'width': 800,\n               'xaxis': {'tickangle': 45, 'tickfont': {'size': 9}, 'title': {'text': 'Features'}},\n               'yaxis': {'tickfont': {'size': 9}, 'title': {'text': 'Features'}}}\n})",
+    "engagement_analysis": "Figure({\n    'data': [{'name': 'Market Relevance',\n              'type': 'bar',\n              'x': [(0.0996, 0.18], (0.18, 0.26], (0.26, 0.34], (0.34, 0.42],\n                    (0.42, 0.5]],\n              'xaxis': 'x2',\n              'y': {'bdata': 'AQkBAgE=', 'dtype': 'i1'},\n              'yaxis': 'y2'}],\n    'layout': {'annotations': [{'font': {'size': 16},\n                                'showarrow': False,\n                                'text': 'Sentiment vs Engagement',\n                                'x': 0.225,\n                                'xanchor': 'center',\n                                'xref': 'paper',\n                                'y': 1.0,\n                                'yanchor': 'bottom',\n                                'yref': 'paper'},\n                               {'font': {'size': 16},\n                                'showarrow': False,\n                                'text': 'Market Relevance',\n                                'x': 0.775,\n                                'xanchor': 'center',\n                                'xref': 'paper',\n                                'y': 1.0,\n                                'yanchor': 'bottom',\n                                'yref': 'paper'},\n                               {'font': {'size': 16},\n                                'showarrow': False,\n                                'text': 'Time-based Engagement',\n                                'x': 0.225,\n                                'xanchor': 'center',\n                                'xref': 'paper',\n                                'y': 0.375,\n                                'yanchor': 'bottom',\n                                'yref': 'paper'},\n                               {'font': {'size': 16},\n                                'showarrow': False,\n                                'text': 'Engagement Distribution',\n                                'x': 0.775,\n                                'xanchor': 'center',\n                                'xref': 'paper',\n                                'y': 0.375,\n                                'yanchor': 'bottom',\n                                'yref': 'paper'}],\n               'height': 800,\n               'showlegend': False,\n               'template': '...',\n               'title': {'text': 'Engagement Analysis'},\n               'xaxis': {'anchor': 'y', 'domain': [0.0, 0.45]},\n               'xaxis2': {'anchor': 'y2', 'domain': [0.55, 1.0]},\n               'xaxis3': {'anchor': 'y3', 'domain': [0.0, 0.45]},\n               'xaxis4': {'anchor': 'y4', 'domain': [0.55, 1.0]},\n               'yaxis': {'anchor': 'x', 'domain': [0.625, 1.0]},\n               'yaxis2': {'anchor': 'x2', 'domain': [0.625, 1.0]},\n               'yaxis3': {'anchor': 'x3', 'domain': [0.0, 0.375]},\n               'yaxis4': {'anchor': 'x4', 'domain': [0.0, 0.375]}}\n})",
+    "trading_signals": "Figure({\n    'data': [{'hoverinfo': 'skip',\n              'line': {'width': 0},\n              'mode': 'lines',\n              'showlegend': False,\n              'type': 'scatter',\n              'x': array(['2025-09-29T06:00:00.000000000', '2025-09-29T07:00:00.000000000',\n                          '2025-09-29T08:00:00.000000000', ..., '2025-10-08T05:00:00.000000000',\n                          '2025-10-08T06:00:00.000000000', '2025-10-08T07:00:00.000000000'],\n                         shape=(218,), dtype='datetime64[ns]'),\n              'y': {'bdata': ('9wO8hn0Z1j/3A7yGfRnWP/cDvIZ9Gd' ... 'Z9GdY/9wO8hn0Z1j/3A7yGfRnWPw=='),\n                    'dtype': 'f8'}},\n             {'fill': 'tonexty',\n              'fillcolor': 'rgba(31, 119, 180, 0.2)',\n              'hoverinfo': 'skip',\n              'line': {'width': 0},\n              'mode': 'lines',\n              'name': 'Confidence Interval',\n              'type': 'scatter',\n              'x': array(['2025-09-29T06:00:00.000000000', '2025-09-29T07:00:00.000000000',\n                          '2025-09-29T08:00:00.000000000', ..., '2025-10-08T05:00:00.000000000',\n                          '2025-10-08T06:00:00.000000000', '2025-10-08T07:00:00.000000000'],\n                         shape=(218,), dtype='datetime64[ns]'),\n              'y': {'bdata': ('a+0E7hIu1T9r7QTuEi7VP2vtBO4SLt' ... '4SLtU/a+0E7hIu1T9r7QTuEi7VPw=='),\n                    'dtype': 'f8'}}],\n    'layout': {'height': 400,\n               'hovermode': 'x unified',\n               'legend': {'orientation': 'h', 'x': 1, 'xanchor': 'right', 'y': 1.02, 'yanchor': 'bottom'},\n               'shapes': [{'line': {'color': 'gray', 'dash': 'dash'},\n                           'opacity': 0.5,\n                           'type': 'line',\n                           'x0': 0,\n                           'x1': 1,\n                           'xref': 'x domain',\n                           'y0': 0,\n                           'y1': 0,\n                           'yref': 'y'}],\n               'showlegend': True,\n               'template': '...',\n               'title': {'font': {'size': 16}, 'text': 'Trading Signals', 'x': 0.5, 'xanchor': 'center'},\n               'width': 800,\n               'xaxis': {'title': {'text': 'Time'}},\n               'yaxis': {'title': {'text': 'Signal Strength'}}}\n})"
+  },
+  "reports": {
+    "validation": "=== Tweet Data Validation Report ===\nTotal tweets: 15\nValid tweets: []\nInvalid tweets: [{'username': 'BeyondTrading07', 'timestamp': '2025-10-04T01:21:57.000Z', 'content': 'Revised Lot Sizes\\n\\n#Nifty50 #banknifty', 'engagement_metrics': {'likes': 64, 'retweets': 5, 'replies': 15, 'quotes': 0}, 'hashtags': ['#Nifty50', '#banknifty'], 'mentions': [], 'collected_at': '2025-10-08T22:22:42.874889', 'tweet_id': 'real_tweet_nifty50_0_1759942362', 'source': 'real_twitter_scraper'}, {'username': 'prsablue', 'timestamp': '2025-10-06T12:21:33.000Z', 'content': 'EXAMPLE OF A \"MINICOIL\" \\n\\n#SANDUMA\\n\\n#nifty #nifty50 #sensex #stockmarket #banknifty #StocksToWatch #giftnifty #StocksInFocus #stocks #watchlist #investment', 'engagement_metrics': {'likes': 9, 'retweets': 1, 'replies': 2, 'quotes': 0}, 'hashtags': ['#SANDUMA', '#nifty', '#nifty50', '#sensex', '#stockmarket', '#banknifty', '#StocksToWatch', '#giftnifty', '#StocksInFocus', '#stocks', '#watchlist', '#investment'], 'mentions': [], 'collected_at': '2025-10-08T22:22:43.409989', 'tweet_id': 'real_tweet_nifty50_1_1759942363', 'source': 'real_twitter_scraper'}, {'username': 'chartkingzzz', 'timestamp': '2025-10-01T13:00:37.000Z', 'content': 'youtube.com/live/r55kicLQD\\n…\\n\\n#Nifty #Nifty50 #Elliott_Wave \\n\\nI discussed this concept during the live session.', 'engagement_metrics': {'likes': 33, 'retweets': 0, 'replies': 4, 'quotes': 0}, 'hashtags': ['#Nifty', '#Nifty50', '#Elliott_Wave'], 'mentions': [], 'collected_at': '2025-10-08T22:22:43.880901', 'tweet_id': 'real_tweet_nifty50_2_1759942363', 'source': 'real_twitter_scraper'}, {'username': 'BullsofMarket12', 'timestamp': '2025-10-07T16:56:23.000Z', 'content': 'Markolines above 180 \\nAt the verge of Base Breakout \\nExpecting this green candle here \\n\\nNo recco, Just sharing my view.\\n\\n#StockMarket #StocksInFocus #Nifty50', 'engagement_metrics': {'likes': 20, 'retweets': 4, 'replies': 2, 'quotes': 0}, 'hashtags': ['#StockMarket', '#StocksInFocus', '#Nifty50'], 'mentions': [], 'collected_at': '2025-10-08T22:22:44.513351', 'tweet_id': 'real_tweet_nifty50_3_1759942364', 'source': 'real_twitter_scraper'}, {'username': 'shobhit211221', 'timestamp': '2025-10-06T14:18:42.000Z', 'content': '“How come all my strategies are profitable but I m not” - A retail trader \\n\\n#nifty #sensex', 'engagement_metrics': {'likes': 8, 'retweets': 0, 'replies': 2, 'quotes': 0}, 'hashtags': ['#nifty', '#sensex'], 'mentions': [], 'collected_at': '2025-10-08T22:23:54.095355', 'tweet_id': 'real_tweet_sensex_0_1759942434', 'source': 'real_twitter_scraper'}, {'username': 'Sahilpahwa09', 'timestamp': '2025-09-29T13:23:52.000Z', 'content': 'Minor degree wave (ii) going on!!! Once done (iii) of 5 next!!!\\n\\n#SENSEX', 'engagement_metrics': {'likes': 70, 'retweets': 3, 'replies': 2, 'quotes': 0}, 'hashtags': ['#SENSEX'], 'mentions': [], 'collected_at': '2025-10-08T22:23:54.526487', 'tweet_id': 'real_tweet_sensex_1_1759942434', 'source': 'real_twitter_scraper'}, {'username': 'MagicNifty', 'timestamp': '2025-10-01T07:58:14.000Z', 'content': '#Sensex Expiry \\n\\n Hows The  Trades !!! \\nHope you are earning Free !!', 'engagement_metrics': {'likes': 29, 'retweets': 4, 'replies': 8, 'quotes': 0}, 'hashtags': ['#Sensex'], 'mentions': [], 'collected_at': '2025-10-08T22:23:54.987552', 'tweet_id': 'real_tweet_sensex_2_1759942434', 'source': 'real_twitter_scraper'}, {'username': 'CNBCTV18Live', 'timestamp': '2025-10-08T07:44:45.000Z', 'content': \"#CNBCTV18Market | Market off day's low; #Sensex back in green\", 'engagement_metrics': {'likes': 14, 'retweets': 2, 'replies': 0, 'quotes': 0}, 'hashtags': ['#CNBCTV18Market', '#Sensex'], 'mentions': [], 'collected_at': '2025-10-08T22:23:55.464159', 'tweet_id': 'real_tweet_sensex_3_1759942435', 'source': 'real_twitter_scraper'}, {'username': 'ak_tradelearner', 'timestamp': '2025-09-30T07:23:22.000Z', 'content': 'सुबह का तारा #banknifty loading ?', 'engagement_metrics': {'likes': 4, 'retweets': 1, 'replies': 0, 'quotes': 0}, 'hashtags': ['#banknifty'], 'mentions': [], 'collected_at': '2025-10-08T22:25:15.459385', 'tweet_id': 'real_tweet_banknifty_0_1759942515', 'source': 'real_twitter_scraper'}, {'username': 'UremO_24', 'timestamp': '2025-09-30T07:40:29.000Z', 'content': 'BE BULLISH & BLOCK THOSE WHO SAYS “21000”\\n\\n#nifty #banknifty', 'engagement_metrics': {'likes': 107, 'retweets': 5, 'replies': 8, 'quotes': 0}, 'hashtags': ['#nifty', '#banknifty'], 'mentions': [], 'collected_at': '2025-10-08T22:25:16.133056', 'tweet_id': 'real_tweet_banknifty_1_1759942516', 'source': 'real_twitter_scraper'}, {'username': 'chartians', 'timestamp': '2025-10-07T06:46:16.000Z', 'content': '#BANKNIFTY \\nRetest  Base  Breakout ', 'engagement_metrics': {'likes': 39, 'retweets': 1, 'replies': 4, 'quotes': 0}, 'hashtags': ['#BANKNIFTY'], 'mentions': [], 'collected_at': '2025-10-08T22:25:16.856563', 'tweet_id': 'real_tweet_banknifty_2_1759942516', 'source': 'real_twitter_scraper'}, {'username': 'MoneyNaad', 'timestamp': '2025-10-05T11:14:01.000Z', 'content': '#BankNifty- Looking very Bullish. Possibility of Inverse H&S. If sustained above 55800, the target is 56600/57300. Minor res @ 55800 & 56100-200\\n\\nGood support @ 55000\\n\\nNo trading suggestion. DYOR!\\n\\n#NiftyBank #Nifty #Nifty50 #GANN', 'engagement_metrics': {'likes': 46, 'retweets': 4, 'replies': 4, 'quotes': 0}, 'hashtags': ['#BankNifty', '#NiftyBank', '#Nifty', '#Nifty50', '#GANN'], 'mentions': [], 'collected_at': '2025-10-08T22:25:17.613945', 'tweet_id': 'real_tweet_banknifty_3_1759942517', 'source': 'real_twitter_scraper'}, {'username': 'AlgoBoffin', 'timestamp': '2025-10-05T08:05:26.000Z', 'content': '#BankNifty Index against Gold has already broken most supports. ReTest 2008 Low against Gold possible.', 'engagement_metrics': {'likes': 22, 'retweets': 0, 'replies': 5, 'quotes': 0}, 'hashtags': ['#BankNifty'], 'mentions': [], 'collected_at': '2025-10-08T22:25:18.330794', 'tweet_id': 'real_tweet_banknifty_4_1759942518', 'source': 'real_twitter_scraper'}, {'username': 'itseliyt', 'timestamp': '2025-09-29T06:30:07.000Z', 'content': 'In this video I broke down my GOLD trade \\n\\nWhy I took the setup\\n\\nHow I managed it to a clean 1:5R\\nThe entries I missed (and what I learned) \\nPerfect mix of lessons + results.\\n$xauusd #Trading', 'engagement_metrics': {'likes': 23, 'retweets': 5, 'replies': 3, 'quotes': 0}, 'hashtags': ['#Trading'], 'mentions': [], 'collected_at': '2025-10-08T22:26:53.829565', 'tweet_id': 'real_tweet_trading_0_1759942613', 'source': 'real_twitter_scraper'}, {'username': 'AnkurPatel59', 'timestamp': '2025-10-07T14:46:00.000Z', 'content': '#Trading', 'engagement_metrics': {'likes': 436, 'retweets': 56, 'replies': 16, 'quotes': 0}, 'hashtags': ['#Trading'], 'mentions': [], 'collected_at': '2025-10-08T22:26:54.400417', 'tweet_id': 'real_tweet_trading_1_1759942614', 'source': 'real_twitter_scraper'}]\nValidity rate: 0.00%\nAverage quality score: 0.67\n\nError Summary:\n  Invalid timestamp format: 15\n  Content too short: 1\n\nWarning Summary:\n  Too many hashtags: 1",
+    "analysis": "=== Text Analysis Report ===\nTotal tweets analyzed: 14\nTotal features extracted: 52\n\nSentiment Statistics:\n  Mean: 0.160\n  Std: 0.218\n  Min: -0.129\n  Max: 0.605\n\nAverage market relevance: 0.250\n\nTop 5 Most Important Features:\n  1. sentiment_confidence: 0.205\n  2. vader_positive: 0.195\n  3. vader_compound: 0.160\n  4. avg_word_length: 0.114\n  5. vader_neutral: 0.087",
+    "signals": "=== Trading Signal Report ===\nTotal signals generated: 218\n\nSignal Distribution:\n  weak: 205 (94.0%)\n  strong_bullish: 9 (4.1%)\n  bullish: 4 (1.8%)",
+    "aggregation": "=== Signal Aggregation Report ===\nTotal aggregated signals: 218\nAggregation method: weighted_average\n\nAggregated Signal Statistics:\n  Mean: 0.338\n  Std: 0.054\n  Min: 0.293\n  Max: 0.483\n\nSignal Distribution:\n  weak: 205 (94.0%)\n  strong_bullish: 9 (4.1%)\n  bullish: 4 (1.8%)\n\nConfidence Statistics:\n  Mean: 0.984\n  Std: nan",
+    "plots": "=== Plot Generation Report ===\nTotal plots created: 5\n1. sentiment_timeline\n2. signal_distribution\n3. market_heatmap\n4. engagement_analysis\n5. trading_signals"
+  },
+  "storage_path": "data/processed\\tweets_20251008_222700.parquet",
+  "pipeline_stats": {
+    "total_tweets_collected": 15,
+    "tweets_after_cleaning": 14,
+    "analysis_features": 52,
+    "signals_generated": 14,
+    "aggregated_signals": 218
+  }
+}
