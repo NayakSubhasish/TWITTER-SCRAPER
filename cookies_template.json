@@ -1,0 +1,29 @@
+{
+  "twitter_cookies": {
+    "__cf_bm": "YOUR_CF_BM_COOKIE_HERE",
+    "__cuid": "YOUR_CUID_COOKIE_HERE",
+    "_twitter_sess": "YOUR_TWITTER_SESS_COOKIE_HERE",
+    "auth_token": "YOUR_AUTH_TOKEN_HERE",
+    "ct0": "YOUR_CT0_COOKIE_HERE",
+    "external_referer": "YOUR_EXTERNAL_REFERER_COOKIE_HERE",
+    "gt": "YOUR_GT_COOKIE_HERE",
+    "guest_id": "YOUR_GUEST_ID_COOKIE_HERE",
+    "guest_id_ads": "YOUR_GUEST_ID_ADS_COOKIE_HERE",
+    "guest_id_marketing": "YOUR_GUEST_ID_MARKETING_COOKIE_HERE",
+    "IDE": "YOUR_IDE_COOKIE_HERE",
+    "kdt": "YOUR_KDT_COOKIE_HERE",
+    "lang": "en",
+    "personalization_id": "YOUR_PERSONALIZATION_ID_COOKIE_HERE",
+    "twid": "YOUR_TWID_COOKIE_HERE"
+  },
+  "notes": {
+    "description": "Template for Twitter/X authentication cookies",
+    "instructions": [
+      "1. Copy this file to 'cookies.json'",
+      "2. Replace all 'YOUR_*_COOKIE_HERE' values with actual cookie values from your browser",
+      "3. To get cookies: Open Twitter in browser, press F12, go to Application/Storage tab, find Cookies, copy values",
+      "4. Keep this file secure and do not share publicly"
+    ],
+    "security_warning": "These cookies provide access to your Twitter account. Keep them secure!"
+  }
+}

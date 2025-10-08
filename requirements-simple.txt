@@ -1,0 +1,37 @@
+# Core dependencies for Market Intelligence System
+# Compatible with Python 3.8+
+
+# Data processing
+pandas
+numpy
+scikit-learn
+
+# Web scraping
+selenium
+undetected-chromedriver
+beautifulsoup4
+requests
+lxml
+fake-useragent
+
+# Text analysis
+nltk
+textblob
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Data storage
+pyarrow
+fastparquet
+
+# Utilities
+tqdm
+python-dotenv
+pyyaml
+
+# Dashboard (optional)
+dash
+# dash-bootstrap-components

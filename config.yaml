@@ -1,0 +1,120 @@
+# Market Intelligence System Configuration
+
+# Data Collection Settings
+data_collection:
+  hashtags:
+    - "#nifty50"
+    - "#sensex" 
+    - "#intraday"
+    - "#banknifty"
+    - "#stockmarket"
+    - "#indianstocks"
+    - "#trading"
+    - "#investing"
+  
+  target_tweets: 2000
+  time_window: "24h"
+  
+  # Browser settings for Selenium
+  browser:
+    headless: false
+    window_size: [1920, 1080]
+    user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    
+  # Rate limiting
+  rate_limits:
+    requests_per_minute: 30
+    delay_between_requests: 2
+    max_retries: 3
+    
+  # Anti-bot measures
+  anti_bot:
+    random_delays: true
+    rotate_user_agents: true
+    use_proxy: false
+
+# Data Processing Settings
+data_processing:
+  # Data cleaning
+  cleaning:
+    remove_duplicates: true
+    normalize_unicode: true
+    remove_special_chars: false
+    min_tweet_length: 10
+    
+  # Storage
+  storage:
+    format: "parquet"
+    compression: "snappy"
+    batch_size: 1000
+    
+  # Deduplication
+  deduplication:
+    method: "content_hash"
+    similarity_threshold: 0.8
+
+# Analysis Settings
+analysis:
+  # Text processing
+  text_processing:
+    language: "en"
+    remove_stopwords: true
+    stem_words: true
+    min_word_length: 2
+    
+  # Feature extraction
+  features:
+    use_tfidf: true
+    use_sentiment: true
+    use_embeddings: true
+    max_features: 1000
+    
+  # Signal generation
+  signals:
+    confidence_threshold: 0.7
+    aggregation_window: "1h"
+    signal_types: ["sentiment", "volume", "momentum"]
+
+# Visualization Settings
+visualization:
+  # Plot settings
+  plots:
+    max_data_points: 10000
+    sampling_method: "random"
+    update_interval: 300  # seconds
+    
+  # Dashboard
+  dashboard:
+    port: 8050
+    debug: false
+    auto_refresh: true
+
+# Performance Settings
+performance:
+  # Concurrency
+  concurrency:
+    max_workers: 4
+    chunk_size: 100
+    
+  # Memory management
+  memory:
+    max_memory_usage: "2GB"
+    streaming_mode: true
+    cache_size: 1000
+
+# Logging Settings
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/system.log"
+  max_file_size: "10MB"
+  backup_count: 5
+
+# Paths
+paths:
+  data_dir: "data"
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  outputs: "data/outputs"
+  logs: "logs"
+  models: "models"
